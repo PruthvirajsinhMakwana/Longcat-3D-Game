@@ -1,0 +1,6 @@
+{
+  "name": "Longcat 3D",
+  "description": "A tactile 3D grid-sliding puzzle game inspired by Longcat. Stretch your cat across recessed voxel arenas to fill every single gap without trapping yourself.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

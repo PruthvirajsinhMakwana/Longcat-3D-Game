@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+@custom-variant short-landscape (@media (max-height: 500px) and (orientation: landscape));
+
+@layer base {
+  :root {
+    --lc-ink: #2A2438;
+    --lc-ink-muted: #5C546E;
+    --lc-surface: #FFFDF9;
+    --lc-surface-soft: #F7F4EE;
+    --lc-surface-warm: #FFF8EB;
+    --lc-accent: #FFE014;
+    --lc-accent-hover: #F5D200;
+    --lc-danger: #E11D48;
+    --lc-success: #059669;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+  }
+
+  html,
+  body,
+  #root {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--lc-ink);
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2.5px solid #2A2438;
+    outline-offset: 2px;
+  }
+}
+
+/* Fixed Full-Viewport Root & Explicit Safe-Area Inset Helpers */
+.app-viewport-root {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.safe-viewport-pad {
+  padding-top: max(0.65rem, var(--safe-top));
+  padding-right: max(0.75rem, var(--safe-right));
+  padding-bottom: max(0.65rem, var(--safe-bottom));
+  padding-left: max(0.75rem, var(--safe-left));
+}
+
+@media (min-width: 640px) {
+  .safe-viewport-pad {
+    padding-top: max(1.1rem, var(--safe-top));
+    padding-right: max(1.5rem, var(--safe-right));
+    padding-bottom: max(1.1rem, var(--safe-bottom));
+    padding-left: max(1.5rem, var(--safe-left));
+  }
+}
+
+.safe-area-bottom {
+  padding-bottom: max(0.85rem, var(--safe-bottom));
+}
+
+.safe-area-right-offset {
+  right: max(0.75rem, var(--safe-right));
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.scroll-touch-y {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroll-touch-x {
+  touch-action: pan-x;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.scroll-touch-x::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tactile Arcade Button Primitives */
+.lc-btn-primary {
+  background-color: #FFE014;
+  color: #2A2438;
+  border: 2px solid #2A2438;
+  box-shadow: 0 4px 0 #2A2438, 0 6px 14px rgba(42, 36, 56, 0.14);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease;
+}
+
+.lc-btn-primary:hover:not(:disabled) {
+  background-color: #F7D508;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #2A2438, 0 8px 18px rgba(42, 36, 56, 0.16);
+}
+
+.lc-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #2A2438;
+}
+
+.lc-btn-primary:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.lc-btn-secondary {
+  background-color: #FFFFFF;
+  color: #2A2438;
+  border: 2px solid #2A2438;
+  box-shadow: 0 3px 0 #2A2438, 0 4px 10px rgba(42, 36, 56, 0.1);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease;
+}
+
+.lc-btn-secondary:hover:not(:disabled) {
+  background-color: #FFFBF2;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #2A2438, 0 6px 14px rgba(42, 36, 56, 0.12);
+}
+
+.lc-btn-secondary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #2A2438;
+}
+
+.lc-btn-secondary:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.lc-surface {
+  background-color: rgba(255, 253, 249, 0.94);
+  color: #2A2438;
+  border: 1.5px solid rgba(42, 36, 56, 0.16);
+  box-shadow: 0 6px 20px rgba(26, 22, 38, 0.12), 0 1px 2px rgba(26, 22, 38, 0.08);
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes sheet-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes backdrop-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes star-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.45) rotate(-14deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.16) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes skin-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 3.6s ease-in-out infinite;
+}
+
+.animate-sheet-up {
+  animation: sheet-slide-up 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-backdrop-fade {
+  animation: backdrop-fade 150ms ease-out both;
+}
+
+.animate-star-pop {
+  animation: star-pop 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-skin-shimmer {
+  background-size: 260% 260%;
+  animation: skin-shimmer 4.5s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-float,
+  .animate-sheet-up,
+  .animate-backdrop-fade,
+  .animate-star-pop,
+  .animate-skin-shimmer {
+    animation: none !important;
+  }
+
+  .lc-btn-primary,
+  .lc-btn-secondary {
+    transition: none !important;
+  }
+}

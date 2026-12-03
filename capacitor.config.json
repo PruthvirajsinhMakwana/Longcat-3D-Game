@@ -1,0 +1,10 @@
+{
+  "appId": "com.longcat3d.puzzle",
+  "appName": "Longcat 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#FBB68B",
+    "allowMixedContent": false
+  }
+}
