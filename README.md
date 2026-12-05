@@ -1,121 +1,125 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=LONGCAT%203D&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=STRETCH.%20FILL.%20SURVIVE.&descAlignY=62&color=0:030712,40:111827,75:1D4ED8,100:06B6D4" width="100%" alt="Longcat 3D — Stretch and Fill Puzzle" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=LONGCAT%203D&fontSize=60&fontColor=2A2438&fontAlignY=38&desc=STRETCH%20%C2%B7%20FILL%20%C2%B7%20CONQUER%20100%20VOXEL%20ARENAS&descAlignY=63&descSize=17&color=0:FFE014,55:FBB68B,100:F59E0B" width="100%" alt="Longcat 3D — Stretch and Fill Puzzle Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&pause=850&color=22D3EE&center=true&vCenter=true&width=900&height=60&lines=Stretch+your+cat.;Fill+every+tile.;Beat+the+boss+trials.;A+motion-first+3D+puzzle+adventure." alt="Animated Longcat game tagline" />
+<br />
 
-<a href="https://longcat-3d.ai.studio/"><img src="https://img.shields.io/badge/PLAY%20LIVE-%F0%9F%90%88%20longcat--3d.ai.studio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Longcat 3D live" /></a>
-<a href="https://pruthvirajsinh.in"><img src="https://img.shields.io/badge/MADE%20BY-Pruthvirajsinh%20Makwana-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Made by Pruthvirajsinh Makwana" /></a>
+<img src="./public/icon.svg" width="104" height="104" alt="Longcat 3D Mascot" />
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=700&size=24&pause=900&color=D97706&center=true&vCenter=true&width=860&height=54&lines=Stretch+your+voxel+cat+across+every+tile.;Conquer+100+handcrafted+levels+%26+Boss+Trials!;Collect+Paw+Coins%2C+Daily+Rewards+%26+Limited+Skins.;Play+Live+on+Web%2C+PWA+Offline+or+Android+APK!" alt="Animated Longcat 3D Tagline" />
+
+<br />
+
+<a href="https://longcat-3d.ai.studio/"><img src="https://img.shields.io/badge/PLAY%20LIVE-%F0%9F%90%88%20longcat--3d.ai.studio-FFE014?style=for-the-badge&logo=googlechrome&logoColor=2A2438" alt="Play Longcat 3D Live" /></a>
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/ANDROID%20APK-Latest%20Release-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Android APK" /></a>
+<a href="https://pruthvirajsinh.in"><img src="https://img.shields.io/badge/MADE%20BY-Pruthvirajsinh%20Makwana-2A2438?style=for-the-badge&logo=github&logoColor=FFE014" alt="Made by Pruthvirajsinh Makwana" /></a>
+
+<br />
+<br />
+
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js_3D-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite PWA](https://img.shields.io/badge/PWA_Offline-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![Capacitor Android](https://img.shields.io/badge/Android_APK-3DDC84?style=flat-square&logo=android&logoColor=black)
 
 </div>
 
-# 🐈 Longcat 3D — Stretch & Fill Puzzle
+---
 
-A playful 3D puzzle adventure where your cat slides through compact boards, stretches its body behind the movement, and fills every recessed tile. **Longcat 3D** combines tactile puzzle logic, expressive character motion, colorful game UI, and a playful studio progression system.
+## 🐈 About Longcat 3D
 
-> **[▶ Play the live game](https://longcat-3d.ai.studio/)** · Slide Longcat, fill the board, unlock the next challenge.
+**Longcat 3D** is a tactile 3D voxel grid-sliding puzzle game built with **React, TypeScript, Vite, and Three.js**. Slide your expressive voxel cat through recessed arenas—every move stretches its body until it hits a wall, cushion, portal, or its own tail. Fill **every single tile** without trapping yourself!
 
-## 🎮 The core loop
+> **[▶ Play Live Now — longcat-3d.ai.studio](https://longcat-3d.ai.studio/)** · Works on Desktop, Mobile Web, Installable Offline PWA, and Android APK.
+
+---
+
+## 🎮 Core Gameplay Loop
 
 <div align="center">
 
-| 01 · Slide | 02 · Stretch | 03 · Fill | 04 · Master |
+| 01 · Slide | 02 · Stretch | 03 · Warp & Bounce | 04 · Fill & Win |
 | :---: | :---: | :---: | :---: |
-| 🕹️ Choose a direction | 🐾 Grow behind the move | 🧩 Cover every tile | 🏆 Chase perfect runs |
+| 🕹️ Swipe, D-Pad, or WASD / Arrows | 🐾 Body stretches behind every move | 🌀 Ride Portals & Soft Cushions | 🏆 Cover 100% of tiles for 3 Stars |
 
 </div>
 
-Each move is simple. The puzzle is deciding **where the next move should end**. Use walls, corners, recessed tiles, and special spaces to guide Longcat through the board without leaving gaps.
+---
 
-## ✨ Game features
+## ✨ Key Features
 
-- 🐾 **Stretchable cat movement** — Longcat grows behind every slide, creating a readable trail of motion.
-- 🧩 **Tile-filling puzzles** — Fill the board completely to solve each challenge.
-- 🌟 **Special tiles** — Discover unique board rules as the difficulty rises.
-- 👹 **Boss trials** — Push your movement planning beyond ordinary puzzle rooms.
-- 🎨 **Colorful game direction** — Friendly character design with a polished neon-arcade atmosphere.
-- 📱 **Responsive play** — Designed for keyboard, touch, and compact screens.
-- 🏅 **Studio progression** — Cosmetics, ranks, and challenge goals give every run a reason to continue.
+- 🗺️ **100-Level Campaign & 5 Voxel Biomes** — Progress through 4 chapters with smooth 3D weather/sky atmospheres and dynamic camera framing (Classic Overhead & 3D Diorama).
+- 👹 **Boss Trials (Levels 50, 75 & 100)** — High-stakes **No-Undo** puzzle gauntlets with exclusive milestone cosmetic unlocks.
+- 📅 **Daily Challenge & Endless Mode** — A fresh UTC-synced daily puzzle with streak tracking plus procedurally generated verified Endless boards.
+- 🪙 **Paw Coins & 7-Day Daily Rewards** — Earn Paw Coins on every victory and claim the 7-day calendar culminating in the limited **Golden Lotus** skin.
+- 🎨 **Cat Studio (Faces, Skins & Boards)** — Customize your cat's expression, animated coat skins, and 3D board material themes.
+- 🏆 **All-India & State Leaderboard** — Compete across Indian states with Google Sign-In cloud sync and unlock the exclusive **Top-Rank Champion** limited skin (`India Top 3` or `State #1`).
+- 💡 **Smart BFS Solver Hint** — Highlights the exact winning move direction in 3D or tells you how many moves to rewind.
+- 📱 **Mobile-First & Offline PWA + Android APK** — Fixed `100dvh` layout, safe-area insets, ergonomic touch D-Pad, offline Service Worker caching, and automated Android APK builds.
 
-## 🎬 Motion graphics & visual design
+---
 
-The game is designed around motion as feedback—not decoration:
-
-- Animated intro/tutorial cards that teach the game in small steps
-- Smooth slide transitions that show Longcat’s path clearly
-- Stretch-and-fill animation that makes every move feel physical
-- Bright tile states, glow accents, and color changes for puzzle feedback
-- Responsive button motion for touch and pointer interactions
-- Camera and board composition designed to keep the active move readable
-
-## 🖼️ Live gameplay screenshot
+## 🖼️ Live Game Preview
 
 <div align="center">
 
 <a href="https://longcat-3d.ai.studio/">
-  <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Flongcat-3d.ai.studio%2F?w=1200" width="92%" alt="Live Longcat 3D gameplay preview" />
+  <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Flongcat-3d.ai.studio%2F?w=1200" width="90%" alt="Longcat 3D Live Preview" />
 </a>
 
 <br />
 
-<sub>Screenshot preview of the live Longcat 3D tutorial and puzzle board. Click the image to play.</sub>
+<sub>Click the preview above to jump straight into <b>Longcat 3D</b>.</sub>
 
 </div>
 
-## 🧩 Meet Longcat
+---
 
-Longcat is the game’s central character: a bright, expressive cat whose body becomes part of the puzzle. The character design keeps three things clear at every moment:
+## 📱 Install on Mobile (PWA & Android APK)
 
-- **Where the head is going**
-- **Which tiles the body has filled**
-- **How the next move will change the board**
+1. **Instant Fullscreen PWA (Android & iOS):** Open [longcat-3d.ai.studio](https://longcat-3d.ai.studio/) on your phone and tap **Install App** from the Home Screen or Settings menu.
+2. **Direct Android `.apk` Download:** Download the latest automatically built `.apk` from the **[GitHub Releases](../../releases/latest)** page (built via `.github/workflows/build-android-apk.yml`).
 
-That clarity lets the character carry personality while still serving the puzzle.
+---
 
-## 🕹️ How to play
+## 🚀 Run Locally
 
-1. Open [longcat-3d.ai.studio](https://longcat-3d.ai.studio/).
-2. Follow the quick guide: slide, fill, learn special tiles, and enter the studio.
-3. Tap an arrow or use the available keyboard controls.
-4. Plan each move so Longcat fills every recessed tile.
-5. Reset when needed and replay for a cleaner, faster solution.
+```bash
+# 1. Install dependencies
+npm install
 
-> Controls can evolve with the live build. The in-game tutorial is the authoritative control guide.
+# 2. Configure optional database env vars (see .env.example)
+cp .env.example .env
 
-## 🛠️ Technology & production
+# 3. Start full-stack dev server on http://localhost:3000
+npm run dev
 
-- TypeScript-first browser game architecture
-- Responsive UI for desktop and mobile play
-- Interactive puzzle-board state management
-- Character animation and motion feedback
-- Modern component-based frontend development
-- AI Studio deployment at [longcat-3d.ai.studio](https://longcat-3d.ai.studio/)
+# 4. Type-check & build for production
+npm run lint
+npm run build
+```
+
+---
 
 ## 👨‍💻 Developer
 
-Built by **[Pruthvirajsinh Makwana](https://pruthvirajsinh.in)** — a creative developer focused on motion-led websites, interactive 3D experiences, browser games, and visual digital products.
+Built by **[Pruthvirajsinh Makwana](https://pruthvirajsinh.in)** — crafting playful 3D web games, motion-driven interfaces, and interactive full-stack experiences.
 
-- Portfolio: [pruthvirajsinh.in](https://pruthvirajsinh.in)
-- GitHub: [PruthvirajsinhMakwana](https://github.com/PruthvirajsinhMakwana)
-- More projects: [GitHub repositories](https://github.com/PruthvirajsinhMakwana?tab=repositories)
-- Email: [pruthvirajsinhpvt@gmail.com](mailto:pruthvirajsinhpvt@gmail.com)
+- 🌐 **Portfolio:** [pruthvirajsinh.in](https://pruthvirajsinh.in)
+- 💻 **GitHub:** [@PruthvirajsinhMakwana](https://github.com/PruthvirajsinhMakwana)
+- 📂 **Projects:** [All Repositories](https://github.com/PruthvirajsinhMakwana?tab=repositories)
+- 📧 **Email:** [pruthvirajsinhpvt@gmail.com](mailto:pruthvirajsinhpvt@gmail.com)
 
-## 🔗 Play & share
-
-<div align="center">
-
-**[🐈 PLAY LONGCAT 3D LIVE →](https://longcat-3d.ai.studio/)**
-
-</div>
-
-## 📄 License
-
-See the repository for the current license and project usage terms.
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:06B6D4,55:1D4ED8,100:030712" width="100%" alt="Longcat 3D footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:F59E0B,50:FBB68B,100:FFE014" width="100%" alt="Longcat 3D Footer Wave" />
 
-<sub>Stretch the limits. Fill the board. Keep moving.</sub>
+<sub><b>LONGCAT 3D</b> · Stretch the limits. Fill every tile.</sub>
 
 </div>

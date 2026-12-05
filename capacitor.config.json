@@ -2,9 +2,12 @@
   "appId": "com.longcat3d.puzzle",
   "appName": "Longcat 3D",
   "webDir": "dist",
-  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
   "android": {
     "backgroundColor": "#FBB68B",
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "captureInput": true
   }
 }
