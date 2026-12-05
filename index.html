@@ -2,6 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (event && typeof event.filename === 'string' && event.filename.indexOf('chrome-extension://') === 0) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>Longcat 3D — Stretch &amp; Fill Puzzle</title>
     <meta name="description" content="A tactile 3D grid-sliding puzzle game inspired by Longcat. Stretch your cat across recessed voxel arenas to fill every single gap without trapping yourself." />
